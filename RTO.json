@@ -54,7 +54,7 @@
   }
  ],
  "sources": [
-  "Engineering/RTO-144/M473B/M473B.rto144.json",
+  "WBSps.ca/Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M473B-Stereo-Submaster-Module/PINOUTS/M473B.rto144.json",
   "Modules/SUMMING/M473B/MANUALS/1984 - M473B - Stereo Submaster.pdf"
  ],
  "pins": [
@@ -116,6 +116,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M473B/M473B.rto144.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M473B-Stereo-Submaster-Module/PINOUTS/M473B.rto144.json"
  }
 }
